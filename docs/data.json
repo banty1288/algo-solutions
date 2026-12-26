@@ -1755,7 +1755,7 @@
       "Math"
     ],
     "note": "Counts how many elements in the array are strictly smaller than each element.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice153.py",
     "path": "solutions/python/practice153.py",
