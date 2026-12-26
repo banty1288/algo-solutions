@@ -5,6 +5,7 @@
 
 class Solution(object):
     def smallerNumbersThanCurrent(self, nums):
+        """Return the count of numbers smaller than each element."""
         res = [0] * len(nums)
         
         for i in range(len(nums)):
